@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hábitos de Saúde e Bem-Estar</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    /* Estilo geral */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #f1c40f;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      color: #2c3e50;
+      margin-bottom: 15px;
+      border-left: 5px solid #f1c40f;
+      padding-left: 10px;
+    }
+
+    p {
+      margin-bottom: 20px;
+    }
+
+    .box {
+      background: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hábitos de Saúde e Bem-Estar</h1>
+    <p>Trabalho escolar - Terceiro Trimestre</p>
+  </header>
+
+  <nav>
+    <a href="#resumo">Resumo</a>
+    <a href="#perguntas">Perguntas</a>
+    <a href="#dados">Dados</a>
+    <a href="#conclusao">Conclusão</a>
+  </nav>
+
+  <section id="resumo">
+    <div class="box">
+      <h2>Resumo</h2>
+      <p>Este projeto tem como objetivo apresentar a importância dos hábitos de saúde e bem-estar no dia a dia. 
+      Com pequenas mudanças de rotina, como manter uma boa alimentação, praticar exercícios físicos e cuidar da saúde mental, 
+      é possível ter mais qualidade de vida e prevenir diversas doenças.</p>
+    </div>
+  </section>
+
+  <section id="perguntas">
+    <div class="box">
+      <h2>Perguntas</h2>
+      <ul>
+        <li><strong>1. Por que é importante beber água todos os dias?</strong><br>
+        Porque a hidratação regula a temperatura do corpo, ajuda na digestão e mantém o bom funcionamento dos órgãos.</li>
+        <li><strong>2. Qual a recomendação mínima de atividade física por semana?</strong><br>
+        Segundo a OMS, pelo menos 150 minutos de atividade moderada ou 75 minutos de atividade intensa por semana.</li>
+        <li><strong>3. Como o sono influencia na saúde?</strong><br>
+        Dormir bem fortalece a memória, regula hormônios e melhora a imunidade.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="dados">
+    <div class="box">
+      <h2>Dados</h2>
+      <p>Uma pesquisa recente mostrou os principais hábitos de saúde adotados por estudantes:</p>
+      <canvas id="graficoHabitos" width="400" height="200"></canvas>
+      <script>
+        const ctx = document.getElementById('graficoHabitos');
+        new Chart(ctx, {
+          type: 'bar',
+          data: {
+            labels: ['Beber água', 'Praticar exercícios', 'Dormir bem', 'Alimentação saudável', 'Meditação'],
+            datasets: [{
+              label: 'Percentual de estudantes que adotam o hábito',
+              data: [80, 60, 70, 65, 30],
+              backgroundColor: '#f1c40f'
+            }]
+          },
+          options: {
+            responsive: true,
+            plugins: {
+              legend: { display: true }
+            }
+          }
+        });
+      </script>
+    </div>
+  </section>
+
+  <section id="conclusao">
+    <div class="box">
+      <h2>Conclusão</h2>
+      <p>Concluímos que os hábitos de saúde e bem-estar são essenciais para a qualidade de vida. 
+      Embora muitos estudantes já cuidem da alimentação, da hidratação e do sono, ainda há desafios em manter a prática regular de exercícios 
+      e em adotar estratégias para cuidar da saúde mental. 
+      Pequenas mudanças podem trazer grandes benefícios no futuro.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - Projeto Educacional</p>
+  </footer>
+</body>
+</html>
